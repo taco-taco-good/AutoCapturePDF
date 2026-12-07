@@ -1,0 +1,16 @@
+# macOS app bundle & build artifacts
+*.app/
+.build/
+.swiftpm/
+build/
+
+# Runtime output & local user config
+output/
+captures_*/
+config.json
+*.tmp_*.pdf
+
+# macOS system files
+.DS_Store
+*.swp
+*~
